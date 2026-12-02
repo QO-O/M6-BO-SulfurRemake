@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class MoveCHaracterController : MonoBehaviour
+public class MoveCharacterController : MonoBehaviour
 {
     [Header("Movement")]
     [SerializeField]private float moveSpeed;
