@@ -7,12 +7,12 @@ public class Weapon : MonoBehaviour
     [SerializeField] int damage;
     void Start()
     {
-        Attack();
+        
     }
 
     void Update()
     {
-        
+        Attack();
     }
 
     private void Attack()
