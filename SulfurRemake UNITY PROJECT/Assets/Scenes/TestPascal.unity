@@ -861,6 +861,7 @@ GameObject:
   - component: {fileID: 1421132671}
   - component: {fileID: 1421132670}
   - component: {fileID: 1421132669}
+  - component: {fileID: 1421132673}
   m_Layer: 0
   m_Name: gun
   m_TagString: Untagged
@@ -954,13 +955,28 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1421132668}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0.392, y: 0.07600021, z: 1.842}
-  m_LocalScale: {x: 0.3207, y: 0.22357719, z: 0.5828}
+  m_LocalScale: {x: 0.5, y: 0.2, z: 0.2}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1941514767}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+--- !u!114 &1421132673
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1421132668}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 407444850afaf054098f2c620b54ca0e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pistol
+  bulletPrefab: {fileID: 3602781041894774644, guid: 40bd3ad794849b9478405bd637ee7dc0, type: 3}
+  bulletSpawnPoint: {fileID: 1421132672}
+  fireRate: 0.1
 --- !u!1 &1452722670
 GameObject:
   m_ObjectHideFlags: 0
