@@ -15,6 +15,8 @@ public class EnemyHoning : MonoBehaviour
     [SerializeField] private float activateRange = 30f;
     [SerializeField] private LayerMask obstacleMask;
 
+    public bool MovementEnabled { get; set; } = true;
+
     private CharacterController controller;
     private Vector3 velocity;
     private float currentSpeed;
@@ -26,6 +28,7 @@ public class EnemyHoning : MonoBehaviour
         {
             GameObject p = GameObject.FindGameObjectWithTag(playerTag);
             if (p != null) player = p.transform;
+            if (!MovementEnabled) { currentSpeed = 0f; return; }
         }
     }
 
