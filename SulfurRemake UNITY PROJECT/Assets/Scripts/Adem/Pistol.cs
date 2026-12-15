@@ -28,7 +28,6 @@ public class Pistol : MonoBehaviour
             Shoot();
         }
 
-        transform.Rotate(0, 50f * Time.deltaTime, 0);
 
         UpdateTrail();
     }
@@ -43,10 +42,10 @@ public class Pistol : MonoBehaviour
 
             PlayTrail(firstPersonCam.transform.position, hit.point, hit);
 
-            if (hit.collider != null && hit.transform.gameObject.CompareTag("Enemy"))
-            {
-               // hit.transform.gameObject.GetComponent<Enemy>().TakeDamage(damage,range)
-            }
+            //if (hit.collider != null && hit.transform.gameObject.CompareTag("Enemy"))
+            //{
+            //    // hit.transform.gameObject.GetComponent<Enemy>().TakeDamage(damage,range)
+            //}
         }
     }
 
