@@ -125,8 +125,10 @@ GameObject:
   - component: {fileID: 8921099524478479807}
   - component: {fileID: 5732351613105747019}
   - component: {fileID: 5539890538460191864}
+  - component: {fileID: 4525785623830263573}
+  - component: {fileID: 5584869388979558790}
   m_Layer: 0
-  m_Name: EnemyPlaceholder
+  m_Name: GoblinYoungPlaceholder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -209,3 +211,38 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Billboard
   yAxisOnly: 1
+  cam: {fileID: 0}
+--- !u!114 &4525785623830263573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2459698198198459944}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa195cd8e774b01459d7bcfed5faf47e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  maxHealth: 100
+  OnDamaged:
+    m_PersistentCalls:
+      m_Calls: []
+  OnDeath:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &5584869388979558790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2459698198198459944}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39a72bf011bd4684789e56ad03153438, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GoblinYoung
+  damage: 15
+  attackRange: 1.5
+  attackCooldown: 1
