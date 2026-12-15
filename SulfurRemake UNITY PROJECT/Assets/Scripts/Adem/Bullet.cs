@@ -4,6 +4,7 @@ public class Bullet : MonoBehaviour
 {
     public float speed = 20f;
     public int damage = 5;
+    public int lifeTime = 50;
 
     void Start()
     {
@@ -11,8 +12,9 @@ public class Bullet : MonoBehaviour
         rb.linearVelocity = transform.right * speed;
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+    private void OnCollisionEnter(Collision collision)
     {
+
         //IHealth health = collision.gameObject.GetComponent<IHealth>();
 
         //if (health != null)
@@ -20,8 +22,17 @@ public class Bullet : MonoBehaviour
         //    health.TakeDamage(damage);
         //}
 
-        //Destroy(gameObject);
+        //BulletHole()
+
+        Destroy(gameObject);
+
         
+        
+
+    }
+    private void Impact()
+    {
+        //Base base = collission.gameObject.GetComponent<Base>();
 
     }
 }
