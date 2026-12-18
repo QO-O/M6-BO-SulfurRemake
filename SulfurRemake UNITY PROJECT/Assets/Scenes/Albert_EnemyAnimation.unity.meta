@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:SulfurRemake UNITY PROJECT/Assets/Scenes/Albert_EnemyAnimation.unity.meta
 guid: 5723d2e0f1edf5344a354c95eccda5f5
+========
+guid: b6dd12fd529237444a759d888989a512
+>>>>>>>> 206c323d63555bcb4c81fe791dcbc2066ad3f0aa:SulfurRemake UNITY PROJECT/Assets/Scenes/MainTestScene.unity.meta
 DefaultImporter:
   externalObjects: {}
   userData: 
